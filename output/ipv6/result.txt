@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-11 11:20:23,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
+2026-12-12 11:17:20,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
 
 ,#genre#
 CCTV-1,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
@@ -15,6 +15,4 @@ CCTV-16,http://go.kdsvip.top/ysp/cctv16
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 东南卫视,http://go.kdsvip.top/ysp/dnws
 东南卫视,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
-甘肃卫视,http://go.kdsvip.top/ysp/gsws
 广西卫视,https://hlscdn.liangtv.cn/live/0c4ef3a44b934cacb8b47121dfada66c/d7e04258157b480dae53883cc6f8123b.m3u8
-贵州卫视,http://go.kdsvip.top/ysp/gzws
