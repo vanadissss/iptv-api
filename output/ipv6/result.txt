@@ -1,18 +1,27 @@
 🕘️更新时间,#genre#
-2026-12-12 11:17:20,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
+2026-12-13 10:04:21,http://cdn5.163189.xyz/163189/rthk33
 
 ,#genre#
+CCTV-1,http://cdn5.163189.xyz/163189/rthk33
 CCTV-1,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
+CCTV-2,http://cdn5.163189.xyz/163189/cctv2
 CCTV-2,http://go.kdsvip.top/ysp/cctv2
+CCTV-4,http://cdn5.163189.xyz/163189/cctv4
 CCTV-4,http://go.kdsvip.top/ysp/cctv4
 CCTV-5+,http://go.kdsvip.top/ysp/cctv5p
 CCTV-7,http://go.kdsvip.top/ysp/cctv7
+CCTV-12,http://cdn5.163189.xyz/163189/cctv12
 CCTV-12,http://go.kdsvip.top/ysp/cctv12
 CCTV-13,https://event.pull.hebtv.com/jishi/cp1.m3u8
 CCTV-13,https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8
+CCTV-14,http://cdn5.163189.xyz/163189/cctv14
 CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8
+CCTV-16,http://cdn5.163189.xyz/163189/cctv16
 CCTV-16,http://go.kdsvip.top/ysp/cctv16
+CCTV-17,http://cdn5.163189.xyz/163189/cctv17
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
-东南卫视,http://go.kdsvip.top/ysp/dnws
+黑龙江卫视,http://go.kdsvip.top/ysp/hljws
 东南卫视,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
-广西卫视,https://hlscdn.liangtv.cn/live/0c4ef3a44b934cacb8b47121dfada66c/d7e04258157b480dae53883cc6f8123b.m3u8
+东南卫视,http://go.kdsvip.top/ysp/dnws
+辽宁卫视,http://go.kdsvip.top/ysp/lnws
+四川卫视,http://go.kdsvip.top/ysp/scws
