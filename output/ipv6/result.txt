@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-19 09:15:07,http://cdn5.163189.xyz/163189/rthk33
+2026-12-19 23:34:58,http://cdn5.163189.xyz/163189/rthk33
 
 ,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33
@@ -27,3 +27,4 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8
 东南卫视,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
+河北卫视,https://event.pull.hebtv.com/live/live101.m3u8
