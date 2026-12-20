@@ -1,9 +1,9 @@
 🕘️更新时间,#genre#
-2026-12-20 08:48:07,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
+2026-12-20 23:46:11,http://cdn5.163189.xyz/163189/rthk33
 
 ,#genre#
-CCTV-1,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33
+CCTV-1,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
 CCTV-1,http://cdn5.163189.xyz/163189/cctv1
 CCTV-2,http://cdn5.163189.xyz/163189/cctv2
 CCTV-2,http://go.kdsvip.top/ysp/cctv2
@@ -28,3 +28,4 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17
 浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8
 东南卫视,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 河北卫视,https://event.pull.hebtv.com/live/live101.m3u8
+天津卫视,https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/main.m3u8
