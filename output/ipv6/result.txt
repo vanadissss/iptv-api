@@ -1,22 +1,13 @@
 🕘️更新时间,#genre#
-2027-01-02 10:39:21,http://cdn5.163189.xyz/163189/cctv1
+2027-01-03 00:59:26,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1799309617&sign=7e21472d59e46df6bc52c59e5935f930&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20261231161337DFF57CE86DB278006E28-lQklPL
 
 ,#genre#
-CCTV-1,http://cdn5.163189.xyz/163189/cctv1
-CCTV-1,http://cdn5.163189.xyz/163189/rthk33
-CCTV-1,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
-CCTV-2,http://cdn5.163189.xyz/163189/cctv2
-CCTV-3,http://cdn5.163189.xyz/163189/cctv3
-CCTV-4,http://cdn5.163189.xyz/163189/cctv4
-CCTV-12,http://cdn5.163189.xyz/163189/cctv12
+CCTV-2,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1799309617&sign=7e21472d59e46df6bc52c59e5935f930&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20261231161337DFF57CE86DB278006E28-lQklPL
+CCTV-3,http://www.ikerobot.com:1234/624878271
 CCTV-13,https://event.pull.hebtv.com/jishi/cp1.m3u8
 CCTV-13,https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8
-CCTV-14,https://php.jdshipin.com/TVOD/iptv.php?id=cctv14
-CCTV-14,http://cdn5.163189.xyz/163189/cctv14
 CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8
-CCTV-16,https://cdn.qd.je/163189.php?id=cctv16
-CCTV-16,https://php.jdshipin.com/TVOD/iptv.php?id=cctv16
-CCTV-16,http://cdn5.163189.xyz/163189/cctv16
 浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 河北卫视,https://event.pull.hebtv.com/live/live101.m3u8
+风云足球,http://epg.pw/stream/6d7bf281e3d739806a73f5373acaa6e01988ec9739f5ac1355ce54b47a928472.m3u8
